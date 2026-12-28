@@ -1,0 +1,7 @@
+fx_version 'cerulean'
+game 'gta5'
+version '1.0.0'
+description 'Meet Pin'
+client_script 'client.lua'
+dependency '/onesync'
+server_script 'server.lua'
